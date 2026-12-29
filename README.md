@@ -12,7 +12,7 @@
 - 🔭 Building scalable Full Stack & AI systems  
 - 🏆 Smart India Hackathon Grand Finalist  
 - 🤖 Exploring Machine Learning & Computer Vision  
-- 🌐 Portfolio: https://rajarshi-mondal.vercel.app/  
+- 🌐 Portfolio: https://rajarshimondal.com/  
 - 📫 Email: mrajarshi570@gmail.com  
 
 ---
